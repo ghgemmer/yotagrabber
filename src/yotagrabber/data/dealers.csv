@@ -360,7 +360,7 @@ code,dealerId,name,url,regionId,state,lat,long,address1,city,zip,phone,vehicleMa
 12100,12100,Oak Lawn Toyota,https://www.oaklawntoyota.com,9999.0,IL,41.72051,-87.72939,4320 West 95th Street,Oak Lawn,60453,(708) 423-5200,toyota
 12102,12102,Arlington Toyota,https://www.toyotaarlington.com,21.0,IL,42.148459,-88.03091,2095 N. Rand Road,Palatine,60074,(847) 485-1200,toyota
 12103,12103,Green Toyota,https://www.greentoyota.com,21.0,IL,39.757097,-89.72978,3901 Wabash Avenue,Springfield,62711,(217) 698-3100,toyota
-12111,12111,Crown Toyota,https://www.crowntoyotadecatur.com,21,IL,39.876323,-88.959282,255 W. Pershing Road,Decatur,62526,(217) 872-5000,toyota
+12111,12111,Crown Toyota,https://www.crowntoyotadecatur.com,21.0,IL,39.876323,-88.959282,255 W. Pershing Road,Decatur,62526,(217) 872-5000,toyota
 12112,12112,Mungenast Alton Toyota,https://www.altontoyota.com,21.0,IL,38.922019,-90.168851,850 Homer Adams Parkway,Alton,62002,(618) 208-2400,toyota
 12114,12114,Toyota of Bourbonnais,https://www.toyotaofbourbonnais.com,21.0,IL,41.162698,-87.886331,555 Latham Drive,Bourbonnais,60914,(815) 933-7700,toyota
 12118,12118,Anderson Toyota,https://www.andersontoyota.com,21.0,IL,42.31946,-88.98382,4100 N. Perryville Road,Loves Park,61111,(815) 397-8995,toyota
@@ -398,7 +398,7 @@ code,dealerId,name,url,regionId,state,lat,long,address1,city,zip,phone,vehicleMa
 12173,12173,Ottawa Toyota,https://www.ottawatoyotadealer.com,9999.0,IL,41.378657,-88.83505,4000 N. Columbus Street,Ottawa,61350,(815) 434-4000,toyota
 12174,12174,Arlington Toyota,https://www.toyotaarlington.com,9999.0,IL,42.148459,-88.03091,2095 N. Rand Road,Palatine,60074,(847) 485-1200,toyota
 12175,12175,Serra Toyota Lincolnwood,https:// www.serratoyotalincolnwood.com,9999.0,IL,42.012862,-87.747539,7225 N. Cicero Avenue,Lincolnwood,60712,(847) 675-7100,toyota
-12176,12176,Kunes Toyota of Springfield,https://www.kunestoyotaofspringfield.com,21,IL,39.757097,-89.72978,3901 Wabash Avenue,Springfield,62711,(217) 698-3100,toyota
+12176,12176,Kunes Toyota of Springfield,https://www.kunestoyotaofspringfield.com,21.0,IL,39.757097,-89.72978,3901 Wabash Avenue,Springfield,62711,(217) 698-3100,toyota
 13027,13027,Bob Rohrman Toyota,https://www.rohrmantoyota.com,21.0,IN,40.418283,-86.832726,3900 State Road 26 East,Lafayette,47905,(765) 448-1000,toyota
 13033,13033,Tom Wood Toyota,https://www.tomwoodtoyota.com,9999.0,IN,39.946533,-86.35094,6408 Crane Drive,Whitestown,46075,(317) 297-2444,toyota
 13035,13035,Evans Toyota,https://www.evanstoyota.com,21.0,IN,41.117427,-85.149608,515 West Coliseum Blvd,Fort Wayne,46808,(260) 482-3730,toyota
@@ -966,7 +966,7 @@ code,dealerId,name,url,regionId,state,lat,long,address1,city,zip,phone,vehicleMa
 37118,37118,South Hills Toyota,https://www.southhillstoyota.com,80.0,PA,40.253359,-80.170748,2403 Washington Road,Canonsburg,15317,(724) 743-1144,toyota
 37125,37125,Faulkner Toyota,https://www.faulknertoyotatrevose.com,9999.0,PA,40.123616,-74.975104,2425 Lincoln Highway,Trevose,19053,(215) 244-9300,toyota
 37126,37126,Toyota of York,https://www.toyotaofyork.com,9999.0,PA,39.983823,-76.685702,1885 Whiteford Road,York,17402,(717) 755-2961,toyota
-37127,37127,Colonial Toyota,https://www.shopcolonialtoyota.com,80.0,PA,40.6208,-79.195245,2600 West Pike Road,Indiana,15701,(724) 349-9100,toyota
+37127,37127,Colonial Toyota,https://www.shopcolonialtoyota.com,80,PA,40.6208,-79.195245,2600 West Pike Road,Indiana,15701,(724) 349-9100,toyota
 37130,37130,Fitzgerald Toyota Chambersburg,https://www.fitzgeraldtoyotachambersburg.com,9999.0,PA,39.925454,-77.62032,1436 Lincoln Way East,Chambersburg,17201,(717) 264-3359,toyota
 37132,37132,Peruzzi Toyota,https://www.peruzzitoyota.com,9999.0,PA,40.300662,-75.287452,2601 N. Bethlehem Pike,Hatfield,19440,(215) 997-1111,toyota
 37134,37134,Williams Toyota of Sayre,https://www.williamstoyotaofsayre.com,80.0,PA,41.98427,-76.543484,2468 Elmira Street,Sayre,18840,(570) 888-2281,toyota
@@ -976,7 +976,7 @@ code,dealerId,name,url,regionId,state,lat,long,address1,city,zip,phone,vehicleMa
 37148,37148,Team Toyota of Glen Mills,https://www.teamtoyotaglenmills.com,9999.0,PA,39.882217,-75.540067,1050 Baltimore Pike,Glen Mills,19342,(484) 845-7905,toyota
 37149,37149,Bobby Rahal Toyota,https://www.bobbyrahaltoyota.com,9999.0,PA,40.23903,-77.052712,6711 Carlisle Pike,Mechanicsburg,17050,(717) 691-0500,toyota
 37150,37150,Team Toyota,https://www.teamtoyotalanghorne.com,9999.0,PA,40.164983,-74.9034,746 E. Lincoln Highway,Langhorne,19047,(215) 741-4200,toyota
-37151,37151,Laurel Toyota,https://www.laureltoyotapa.com,80.0,PA,40.266769,-78.863245,933 Eisenhower Blvd.,Johnstown,15904,(814) 269-3400,toyota
+37151,37151,Laurel Toyota,https://www.laureltoyotapa.com,80,PA,40.266769,-78.863245,933 Eisenhower Blvd.,Johnstown,15904,(814) 269-3400,toyota
 37152,37152,Sloane Toyota of Philadelphia,https://www.sloanetoyotaphiladelphia.com,9999.0,PA,40.05566,-75.074228,1546 Cottman Avenue,Philadelphia,19111,(215) 742-9300,toyota
 37153,37153,Koch 33 Toyota,https://www.koch33toyota.com,9999.0,PA,40.700076,-75.287485,3816 Hecktown Road,Easton,18045,(610) 253-9191,toyota
 37154,37154,Tri County Toyota,https://www.tricountytoyota.com,9999.0,PA,40.22128,-75.54478,15 D & L Drive,Limerick,19468,(610) 495-4588,toyota
@@ -1008,8 +1008,9 @@ code,dealerId,name,url,regionId,state,lat,long,address1,city,zip,phone,vehicleMa
 37202,37202,LeadCar Toyota Hazleton,https://www.leadcartoyotahazleton.com,9999.0,PA,40.989265,-76.011601,730 Airport Road,Hazleton,18202,(570) 453-4141,toyota
 37203,37203,Delaney Toyota of Dubois,https://www.delaneytoyota.com,80.0,PA,41.120332,-78.737563,860 Beaver Drive,Dubois,15801,(814) 371-3333,toyota
 37204,37204,Jim Shorkey Toyota of Greensburg,https://www.jimshorkeytoyotagreensburg.com,80.0,PA,40.29837,-79.481549,4964 Route 30,Greensburg,15601,(724) 837-6693,toyota
-37205,37205,Bobby Rahal Toyota of State College,https://www.bobbyrahaltoyotaofstatecollege.com,9999.0,PA,40.804511,-77.882559,120 East Clinton Avenue,State College,16803,(814) 237-5713,toyota
+37205,37205,Bobby Rahal Toyota of State College,https://www.bobbyrahaltoyotaofstatecollege.com,80,PA,40.804511,-77.882559,120 East Clinton Avenue,State College,16803,(814) 753-1400,toyota
 37206,37206,Toyota of Allentown,https://www.toyotaofallentown.com,9999.0,PA,40.574557,-75.479487,1951 Lehigh Street,Allentown,18103,(610) 437-6711,toyota
+37207,37207,Toyota of Altoona,https://www.toyotaofaltoona.com,80,PA,40.451481,-78.394489,1000 S. Logan Boulevard,Hollidaysburg,16648,(814) 695-5533,toyota
 38025,38025,Valenti Toyota,https://www.valentitoyota.com,17.0,RI,41.350573,-71.768238,6 Langworthy Road,Westerly,02891,(401) 322-7200,toyota
 38026,38026,Balise Toyota of Warwick,https://www.balisetoyotaofwarwick.com,17.0,RI,41.742346,-71.429872,1400 Post Road,Warwick,02888,(401) 785-8900,toyota
 38029,38029,Toyota of Smithfield,https://www.toyotaofsmithfield.com,17.0,RI,41.935296,-71.491401,550 George Washington Hwy,Smithfield,02917,(401) 723-0972,toyota

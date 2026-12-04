@@ -1,6 +1,6 @@
-Readme.txt updated 12/2/2026  (version history for Readme.txt at https://github.com/ghgemmer/yotagrabber/blob/main/output/Readme.txt)
+Readme.txt updated 12/3/2026  (version history for Readme.txt at https://github.com/ghgemmer/yotagrabber/blob/main/output/Readme.txt)
 No Current Alerts -  Last Alert on 10-19-2026 -  Toyota has changed the interface to the graphql API again, and luckily program was quickly fixed same day to account for that.
-Last update -  12/2/2026 Added statement about Google drive Phishing warnings showing up.
+Last update -  12/3/2026 Added statement about Google drive Phishing warnings showing up.  Possibly it is some dealer URL causing the warning.
 
 TABLE OF CONTENTS
 Section 1 Overview
@@ -36,7 +36,7 @@ event files for the last 14 days which contain added VINs, modified contents of 
 collection over that time period.
 Note that as of 11/30/2036, Google apparently is now applying Phishing warnings when the files are accessed on the google drive. I have
 requested these be reviewed and they have removed the warning for that file for that day but since the files are updated each day I get 
-the warning the next day.  In the process of determining how to get this corrected.
+the warning the next day.  Note sure what is triggering this, possibly some dealer URL is causing it..
 
 The spreadsheets allow a person to see vehicles when they are allocated, with exceptions for Lexus, so they can maximize their ability to get 
 the car they want, and hopefully get it earlier than it would normally take.

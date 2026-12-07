@@ -205,6 +205,7 @@ credentials.json
 !/src/searchRx350hLuxuryMidwest.py
 !/src/SearchVehiclesRx350_config.yaml
 !/src/SearchVehiclesRx350h_config.yaml
+!/src/SearchForVehiclesNotificationAndOutputFormatDescription.txt
 
 # reinclude files in /src/ouput
 # Must do this as git ignores that subdirectory (and anything in it on down) 

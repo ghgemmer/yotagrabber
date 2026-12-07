@@ -1,0 +1,31 @@
+You basically specify the match criteria you want (trim, color, price, options, distance, etc), any column label in the spreadsheets
+can be specified.
+The search program can be setup to check every X hours, and usually I have it run every 5 hours.
+Since I run the daily spreadsheet updates for all toyota/lexus modesl, the user search program checks are not done during that time to avoid
+traffic throttling/issues with the Toyota/Lexus national inventory search websites. So usually the user search program checks are run
+from 7am CDT to 8:30pm CDT.
+You get notified via email and or text, although text has the following limitations.
+Text alerts depend on what cell phone carrier you are using as I am using the carrier's email to text capability 
+for sending texts which is a free service  (otherwise I would need to pay a fee to restart my Twilio account to send texts without restrictions). 
+Also the email to text capability might have considerable delay so I would need to send a test message to see if the delay is acceptable 
+(maybe a minute at most).
+Also the text message will only be to alert you to go look at the associated email which will have an attached text file of the results.
+So what is your carrier and cellphone number?
+
+So results, which contain all matches and just removed ones, that will be sent, have each line with a 
+Diff Prefix of  "***ADDED",  "***MODED",  "***REMOVED",   or blank.
+***ADDED is a car that was not in the previous run, but the current run just matched.
+***MODED is some attribute of the car has changed (price, options, etc) since the previous run, but still meets the criteria.
+A list at the end of the line shows the field and old and new value for fields that have changed.
+***REMOVED is a car that had matched in the previous run,  no longer matches now or no longer appears in inventory, so you are alerted to a car that has gone away.
+Blank is the car is the same as last time
+Results are only sent when a change has occured, i.e. an ADDED, MODED, or REMOVED entry appears, so you are not getting emails if
+nothing has changed to keep from clogging up your email.
+
+The results text file is tab delimited.  So you can open it with any text editor 
+or you can also open it in excel and specify a tab as the delimiter of columns to see it in a spreadsheet.
+
+One other thing is that the emails you get will have a google warning that google could not verify who sent it , 
+and that is because I am using the google email API to send emails and my program that uses it is only in the test mode 
+and not the release/production mode.  
+Release/production mode requires a lot of effort which for how little I use this I don't want to go through.

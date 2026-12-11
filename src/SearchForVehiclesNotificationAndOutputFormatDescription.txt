@@ -1,5 +1,10 @@
 You basically specify the match criteria you want (trim, color, price, options, distance, etc), any column label in the spreadsheets
-can be specified.
+can be specified.  Typically the criteria will always include Pre-Sold = False so you don't look for vehicles that are definitely already
+presold although even with Pre-Sold = False sometimes the vehicle can already be spoken for or presold.
+Hold Status is left as anything because you typically look at the vehicles with Hold Status of Blank, None, Available first and then
+those with Hold Status of DealerHold last as DealerHold more often than not means it is spoken for in some manner (through a wait list, or reserved,
+or the dealer expects it will go fast).
+
 The search program can be setup to check every X hours, and usually I have it run every 5 hours.
 Since I run the daily spreadsheet updates for all toyota/lexus modesl, the user search program checks are not done during that time to avoid
 traffic throttling/issues with the Toyota/Lexus national inventory search websites. So usually the user search program checks are run
